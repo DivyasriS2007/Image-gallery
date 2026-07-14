@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1> Image Gallery</h1>
+
+<div class="buttons">
+
+
+<button onclick="filterSelection('Recents')">Recents</button>
+
+<button onclick="filterSelection('Camera')">Camera</button>
+
+<button onclick="filterSelection('Favourites')">Favourites</button>
+
+<button onclick="filterSelection('ScreenShots')">ScreenShots</button>
+
+</div>
+
+<div class="gallery">
+
+<div class="image Recents">
+<img src="C:\Users\HP\Downloads\pexels-shots2go-36504097.jpg" onclick="openLightbox(0)">
+</div>
+
+<div class="image Camera">
+<img src="C:\Users\HP\Downloads\pexels-ian-panelo-34242815.jpg" onclick="openLightbox(1)">
+</div>
+
+<div class="image Recents">
+<img src="C:\Users\HP\Downloads\pexels-renantaglia-31666557.jpg" onclick="openLightbox(2)">
+</div>
+
+<div class="image Favourites">
+<img src="C:\Users\HP\Downloads\pexels-muhamad-izzul-isyraf-mohd-radzi-2159215967-35871158.jpg" onclick="openLightbox(3)">
+</div>
+
+<div class="image Camera">
+<img src="C:\Users\HP\Downloads\pexels-ian-panelo-34242815.jpg" onclick="openLightbox(4)">
+</div>
+
+<div class="image Recents">
+<img src="C:\Users\HP\Downloads\pexels-renantaglia-31666557.jpg" onclick="openLightbox(5)">
+</div>
+
+<div class="image ScreenShots">
+<img src="C:\Users\HP\Downloads\pexels-muhamad-izzul-isyraf-mohd-radzi-2159215967-35871158.jpg" onclick="openLightbox(6)">
+</div>
+
+<div class="image ScreenShots">
+<img src="C:\Users\HP\Downloads\leo_visions-y9lJx_vO2pw-unsplash.jpg" onclick="openLightbox(7)">
+</div>
+
+</div>
+
+<div id="lightbox">
+
+<span class="close" onclick="closeLightbox()">×</span>
+
+<button class="prev" onclick="changeImage(-1)">❮</button>
+
+<img id="lightbox-img">
+
+<button class="next" onclick="changeImage(1)">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
